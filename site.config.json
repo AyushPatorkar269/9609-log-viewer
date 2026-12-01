@@ -1,6 +1,7 @@
 {
   "title": "Team 9609 Log Viewer",
   "teamNumber": 9609,
+  "defaultLayout": "AdvantageScope 19-4-2026.json",
   "logSources": [
     {
       "repo": "AyushPatorkar269/logs-9609-2026",
