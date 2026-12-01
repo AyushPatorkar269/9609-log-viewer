@@ -1,0 +1,18 @@
+{
+  "title": "Team 9609 Log Viewer",
+  "teamNumber": 9609,
+  "logSources": [
+    {
+      "repo": "AyushPatorkar269/logs-9609-2026",
+      "branch": "main",
+      "folder": "2026"
+    }
+  ],
+  "excludeBundledAssets": [
+    "Field2d_20252026FTCFieldV1",
+    "Field2d_FTCEvergreen",
+    "Field3d_20252026FTCFieldV1",
+    "Robot_FTCDriveBaseV1",
+    "Robot_FTCSimpleDriveBase"
+  ]
+}
